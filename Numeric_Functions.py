@@ -118,3 +118,16 @@ if(num % 2 == 0):
     print(f"{num} is Even")
 else:    
     print(f"{num} is Odd")
+
+
+"""
+VALIDATE:
+    - is_integer(): It checks whether a float has a non decimal part a whole number.
+        eg: 7.0 Its Integer
+    - isinstance( value, type ) : Checks the value belongs to certain type.   
+"""
+
+num = 7.0
+print(num.is_integer())
+
+print(isinstance(num, str))
