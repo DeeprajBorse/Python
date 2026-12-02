@@ -62,3 +62,19 @@ else:
     print("Valid Password")    
 
 
+CountryCode = input("Enter CountryCode: ").upper()
+
+match CountryCode:
+    case 'USA':
+        print("United States Of America")
+    case 'IND':
+        print("India")   
+    case 'DE':
+        print("Germany")  
+    case 'UAE':
+        print("United Arab Emirates")
+    case 'UK':
+        print("United Kingdom")
+    case _: 
+        print("Didn't have data ")             
+
