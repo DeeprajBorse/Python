@@ -7,7 +7,7 @@ TUPLE:
 """
 
 # USE CASE: Protect your Values.
-"""
+
 name = ('Maria', 'SARA', 'Dexter', 'michel')
 print(tuple(map(lambda x: x.capitalize(), name)))
 
@@ -268,7 +268,6 @@ print("All Alphabetical Values in tuple mixed:",tuple(filter(str.isalpha, mixed)
 mixed = (123, 0, None, '', "Megon", True, 452, "Sam", False)
 print(tuple(filter(None, mixed)))
 
-"""
 # Lambda Functions:
 
 square = lambda x: x*x
@@ -315,7 +314,7 @@ print(tuple(disc_price))
 data = (("M aRia ", 85), (" KEVIN ", 75), (" DeXT er", 69), ("mar lo", 62), ("H  a r  ry", 90))
 
 clean_data = (
-    d[0].strip().capitalize().replace(" ", "")
+    (d[0].strip().capitalize().replace(" ", ""), d[1])
     for d in data
     if d[1] > 70
 )
